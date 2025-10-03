@@ -1,0 +1,3 @@
+-- Step 1: Define the simple question
+-- Question: What is the total salary of all football players?
+-- No SQL yet, just documentation.
